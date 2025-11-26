@@ -1,0 +1,46 @@
+# виртуальное окружение
+venv/
+env/
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# системные файлы
+.DS_Store
+Thumbs.db
+
+# логи
+*.log
+
+# переменные окружения
+.env
+
+# шаблоны DOCX (исключаем всё, кроме фиктивных файлов)
+*.docx
+*.doc
+
+# но если есть один файл, который НЕ надо игнорировать — убери минус ниже:
+# !example.docx
+
+# временные файлы генерации
+generated/
+output/
+tmp/
+temp/
+
+# тестовые файлы
+tests/*
+*.tmp
+*.bak
+
+# python build
+build/
+dist/
+*.egg-info/
